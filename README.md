@@ -1,6 +1,6 @@
 # NoExZOS Repository
 
-Official pacman repository + install media for **NoExZOS 1.0 (Sovereign)** — a minimal Linux distribution built from Linux From Scratch.
+Official pacman repository + install media for **Nebula 7R OS**— a minimal Linux distribution built from Linux From Scratch.
 
 ##  Quick Start
 
