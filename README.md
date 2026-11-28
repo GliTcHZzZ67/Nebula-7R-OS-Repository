@@ -1,4 +1,4 @@
-# NoExZOS Repository
+# Nebula 7R OS Repository
 
 Official pacman repository + install media for **Nebula 7R OS**— a minimal Linux distribution built from Linux From Scratch.
 
