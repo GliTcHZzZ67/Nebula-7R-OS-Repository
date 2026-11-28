@@ -10,7 +10,7 @@ Edit `/etc/pacman.conf`:
 
     [noexzos]
     SigLevel = Never
-    Server = https://glitchzzz67.github.io/NoExZ-OS-Repository/$arch
+    Server = https://glitchzzz67.github.io/Nebula-7R-OS-Repository/$arch
 
 ### 2. Sync & install
 
